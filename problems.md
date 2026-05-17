@@ -1,19 +1,13 @@
-<!-- Edit this file to control the checklist shown in the web UI. -->
+# XXXI OI
+## etap1
+- bud
+- cza
+- zap
+- sat
+- prz
 
-# Dynamic Programming
-## Warmup
-- BAG
-- STAMP
-
-## Advanced
-- COIN_REMOVAL
-- PARTITION
-
-# Graph Theory
-## Shortest Paths
-- METRO
-- COMMUTE
-
-## Trees
-- ROOTED_PATHS
-- LEAF_SUM
+## etap2
+- poj
+- cia
+- ryc
+- lic
